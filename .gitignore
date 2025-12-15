@@ -1,0 +1,25 @@
+node_modules
+.env
+cache
+artifacts
+
+# Hardhat files
+coverage
+coverage.json
+typechain-types
+
+# OS / editor
+.DS_Store
+.idea
+.vscode
+dist
+node_modules
+.env
+cache
+artifacts
+.DS_Store
+coverage
+.hardhat
+typechain-types
+dist
+
